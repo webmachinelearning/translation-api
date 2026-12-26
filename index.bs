@@ -659,6 +659,8 @@ The <dfn attribute for="LanguageDetector">inputQuota</dfn> getter steps are to r
         1. [=Assert=]: |result| is a [=list=] of {{LanguageDetectionResult}} dictionaries. (It is not null, since in that case |abortedDuringOperation| would have been true.)
 
         1. [=Resolve=] |promise| with |result|.
+
+  1. Return |promise|.
 </div>
 
 <div algorithm>
