@@ -371,7 +371,7 @@ The <dfn attribute for="Translator">inputQuota</dfn> getter steps are to return 
 
     <p class="note">In reality, we expect that implementations will check the input usage against the quota as part of the same call into the model as the translation itself. The steps are only separated in the specification for ease of understanding.
 
-  1. In an [=implementation-defined=] manner, subject to the following guidelines, begin the processs of translating |input| from |sourceLanguage| into |targetLanguage|.
+  1. In an [=implementation-defined=] manner, subject to the following guidelines, begin the process of translating |input| from |sourceLanguage| into |targetLanguage|.
 
      If |input| is the empty string, or otherwise consists of no translatable content (e.g., only contains whitespace, or control characters), then the resulting translation should be |input|. In such cases, |sourceLanguage| and |targetLanguage| should be ignored.
 
